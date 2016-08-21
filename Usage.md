@@ -36,3 +36,9 @@ If you find a box that does not match a symbol you can change the coordinates or
 As an alternative to finding a bounding box in the table, you can also simply left-click on it on the page. Right-clicking on it lets you split a box in half or merge it with the previous or next box.
 
 After you are happy with the bounding boxes on a page, you should save the box file with File &rarr; Save Box File. The box file is then saved to the "preprocessed" folder in the "tesseract-project" directory. Box files are compatible with other Tesseract Box Editors. When you have created several box files, you can run Tesseract for training, [as described on the Tesseract wiki](https://github.com/tesseract-ocr/tesseract/wiki/TrainingTesseract#run-tesseract-for-training).
+
+## Symbol Overview
+
+This view has a list of all characters on the current page ranked by their number of occurrences (in parentheses). When you select a symbol, you see a list of all variants of that symbol on the current page. By default, they are ranked by Tesseract's detection confidence, which can also be changed to size (width &times; height) or weight (number of black pixels). You can also review the characters features as seen by Tesseract when right-clicking on a symbol and selecting "Show features".
+
+The purpose of this step is to give you a way to quickly find incorrect symbols in the box files of the previous step.
