@@ -48,3 +48,11 @@ The purpose of this step is to give you a way to quickly identify and correct in
 This step displays the original scan and the recognized text side-by-side. You can show or hide not only different levels of bounding boxes like symbols, words, and paragraphs, but also detected base lines and line numbers (only visible when the zoom level is &ge; 50%).
 
 When word boxes are enabled, right-clicking them gives you information about the word recognition confidence and detected font features. When symbol boxes are shown, right-clicking them gives you possible alternative characters.
+
+## Evaluation
+
+TODO
+
+## Batch Export
+
+TODO
