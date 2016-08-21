@@ -41,4 +41,10 @@ After you are happy with the bounding boxes on a page, you should save the box f
 
 This view has a list of all characters on the current page ranked by their number of occurrences (in parentheses). When you select a symbol, you see a list of all variants of that symbol on the current page. By default, they are ranked by Tesseract's detection confidence, which can also be changed to size (width &times; height) or weight (number of black pixels). You can also review the characters features as seen by Tesseract when right-clicking on a symbol and selecting "Show features".
 
-The purpose of this step is to give you a way to quickly find incorrect symbols in the box files of the previous step.
+The purpose of this step is to give you a way to quickly identify and correct incorrect symbols in the box files of the previous step.
+
+## Recognition
+
+This step displays the original scan and the recognized text side-by-side. You can show or hide not only different levels of bounding boxes like symbols, words, and paragraphs, but also detected base lines and line numbers (only visible when the zoom level is &ge; 50%).
+
+When word boxes are enabled, right-clicking them gives you information about the word recognition confidence and detected font features. When symbol boxes are shown, right-clicking them gives you possible alternative characters.
