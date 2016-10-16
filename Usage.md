@@ -15,9 +15,11 @@ The working pane will show the image, which is selected in the images list appli
 
 ## Getting started
 
-### Important settings
+### Installing Tesseract language files
 
-Before you can start creating new projects, you have to set the environment variable `TESSDATA_PREFIX`, which points at the directory that contains your "tessdata" directory. Usually this environment variable is set when you install Tesseract through an installer (if you just unzipped some package, you have to set this on your own).
+1. Download the latest release of Tesseract language files from the [tessdata releases page](https://github.com/tesseract-ocr/tessdata/releases). ("Tessdata" is what Tesseract calls its definitions for recognizing a specific language.)
+2. Unzip/untar the archive to some directory on your computer (in this guide, I'll use `C:\Program Files\Tesseract-OCR\tessdata` as an example).
+3. Set an environment variable `TESSDATA_PREFIX` to the parent of the newly created directory. (`C:\Program Files\Tesseract-OCR` in our example.)
 
 ### Creating a new project
 
