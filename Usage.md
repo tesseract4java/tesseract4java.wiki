@@ -17,7 +17,7 @@ The working pane will show the image, which is selected in the images list appli
 
 ### Important settings
 
-Before you can start creating new projects, you have to set the environment variable `TESSDATA_PREFIX`, which points at the directory that contains your "tessdata" directory. Usually this environment variable is set when you install Tesseract.
+Before you can start creating new projects, you have to set the environment variable `TESSDATA_PREFIX`, which points at the directory that contains your "tessdata" directory. Usually this environment variable is set when you install Tesseract through an installer (if you just unzipped some package, you have to set this on your own).
 
 ### Creating a new project
 
